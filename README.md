@@ -584,9 +584,7 @@ and verbally explains:
 4. what eps / min_samples control and what noise points mean,
 5. why the three algorithms agree or disagree,
 6. what each segment means for the mall's marketing team.
-
-<!-- 🔴 PASTE YOUR DRIVE / YOUTUBE VIDEO URL IN THE BADGE AT THE TOP AND HERE: -->
-🔗 **Video link:** *will be updated here after recording (Drive / YouTube, unlisted).*
+(Link is on top header buttons)
 
 ---
 
