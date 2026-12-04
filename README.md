@@ -27,7 +27,7 @@
   <a href="https://github.com/DevanshiBachhote2007/Customer_segment/blob/main/UL_PR1.ipynb"><img src="https://img.shields.io/badge/📓_Jupyter_Notebook-UL_PR1.ipynb-CC0000?style=for-the-badge&logo=jupyter&logoColor=white" alt="Notebook"></a>
   <a href="https://github.com/DevanshiBachhote2007/Customer_segment/blob/main/PR%201.pdf"><img src="https://img.shields.io/badge/❓_Question_Paper-PR_1.pdf-1F70B8?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Question paper"></a>
   <a href="https://github.com/DevanshiBachhote2007/Customer_segment/blob/main/UL_PR1_Theory_Handbook.pdf"><img src="https://img.shields.io/badge/📖_Theory_Handbook-PDF-8AC926?style=for-the-badge&logo=mdbook&logoColor=black" alt="Theory handbook"></a>
-  <a href="#-video-explanation"><img src="https://img.shields.io/badge/🎥_Video_Explanation-Watch-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video"></a>
+  <a href="https://drive.google.com/file/d/1AQlbejvFn0gtfGupvp7QxntANQm6jxbn/view?usp=sharing"><img src="https://img.shields.io/badge/🎥_Video_Explanation-Watch-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Video"></a>
   <a href="https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python"><img src="https://img.shields.io/badge/📊_Dataset-Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Dataset"></a>
 </p>
 
